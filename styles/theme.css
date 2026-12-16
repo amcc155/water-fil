@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+  --color-primary: 11 37 69;
+  --color-primary-hover: 18 57 96;
+  --color-primary-contrast: 255 255 255;
+  --color-secondary: 19 196 214;
+  --color-secondary-hover: 10 165 184;
+  --color-secondary-contrast: 5 29 43;
+  --color-accent: 232 121 90;
+  --color-accent-hover: 202 91 63;
+  --color-accent-contrast: 36 22 18;
+  --color-bg: 247 249 251;
+  --color-bg-alt: 237 244 247;
+  --color-surface: 255 255 255;
+  --color-surface-raised: 255 255 255;
+  --color-overlay: 11 37 69;
+  --color-text: 20 40 59;
+  --color-text-muted: 83 105 123;
+  --color-text-inverse: 255 255 255;
+  --color-link: 12 95 124;
+  --color-link-hover: 7 64 87;
+  --color-border: 215 227 233;
+  --color-border-strong: 163 185 196;
+  --color-focus-ring: 19 143 168;
+  --color-success: 31 111 84;
+  --color-warning: 146 83 17;
+  --color-danger: 166 55 47;
+  --color-info: 37 104 146;
+  --color-hardness-soft: 46 154 189;
+  --color-hardness-slightly-hard: 87 169 127;
+  --color-hardness-hard: 207 171 71;
+  --color-hardness-very-hard: 214 125 63;
+  --color-hardness-extreme: 179 75 72;
+  --gradient-hero: linear-gradient(128deg, rgb(var(--color-primary)) 0%, rgb(var(--color-primary-hover)) 100%);
+  --gradient-cta: linear-gradient(115deg, rgb(var(--color-primary)) 0%, rgb(var(--color-primary-hover)) 100%);
+  --theme-meta-color: rgb(var(--color-primary));
+  --shadow-color: 11 37 69;
+  --font-heading: var(--font-plus-jakarta), 'Avenir Next', sans-serif;
+  --font-body: var(--font-inter), 'Avenir Next', sans-serif;
+}
+
+html[data-theme='forest'] {
+  --color-primary: 24 63 51; --color-primary-hover: 16 77 57; --color-primary-contrast: 255 255 255;
+  --color-secondary: 139 190 104; --color-secondary-hover: 115 164 79; --color-secondary-contrast: 23 43 29;
+  --color-accent: 139 190 104; --color-accent-hover: 115 164 79; --color-accent-contrast: 23 43 29;
+  --color-bg: 248 250 245; --color-bg-alt: 238 243 232; --color-surface: 255 255 255; --color-surface-raised: 255 255 255; --color-overlay: 24 63 51;
+  --color-text: 31 48 38; --color-text-muted: 86 105 87; --color-text-inverse: 255 255 255; --color-link: 29 104 73; --color-link-hover: 17 74 51;
+  --color-border: 216 226 210; --color-border-strong: 167 189 160; --color-focus-ring: 93 151 83; --color-success: 37 111 71; --color-warning: 137 82 20; --color-danger: 157 53 46; --color-info: 41 105 120;
+  --color-hardness-soft: 57 144 162; --color-hardness-slightly-hard: 92 157 91; --color-hardness-hard: 195 160 67; --color-hardness-very-hard: 197 117 56; --color-hardness-extreme: 165 72 66;
+  --gradient-hero: linear-gradient(128deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --gradient-cta: linear-gradient(115deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --shadow-color: 24 63 51;
+}
+
+html[data-theme='sunset'] {
+  --color-primary: 70 37 68; --color-primary-hover: 91 48 86; --color-primary-contrast: 255 255 255;
+  --color-secondary: 226 143 94; --color-secondary-hover: 203 112 66; --color-secondary-contrast: 47 28 20;
+  --color-accent: 226 143 94; --color-accent-hover: 203 112 66; --color-accent-contrast: 47 28 20;
+  --color-bg: 251 248 246; --color-bg-alt: 245 237 235; --color-surface: 255 255 255; --color-surface-raised: 255 255 255; --color-overlay: 70 37 68;
+  --color-text: 51 38 51; --color-text-muted: 107 88 103; --color-text-inverse: 255 255 255; --color-link: 117 56 95; --color-link-hover: 81 37 70;
+  --color-border: 230 215 223; --color-border-strong: 193 166 182; --color-focus-ring: 151 89 135; --color-success: 44 112 78; --color-warning: 138 77 20; --color-danger: 164 51 50; --color-info: 56 100 137;
+  --color-hardness-soft: 64 143 177; --color-hardness-slightly-hard: 89 157 119; --color-hardness-hard: 193 155 69; --color-hardness-very-hard: 211 112 61; --color-hardness-extreme: 169 69 82;
+  --gradient-hero: linear-gradient(128deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --gradient-cta: linear-gradient(115deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --shadow-color: 70 37 68;
+}
+
+html[data-theme='mono'] {
+  --color-primary: 37 43 51; --color-primary-hover: 53 62 72; --color-primary-contrast: 255 255 255;
+  --color-secondary: 93 184 196; --color-secondary-hover: 65 150 164; --color-secondary-contrast: 15 34 38;
+  --color-accent: 93 184 196; --color-accent-hover: 65 150 164; --color-accent-contrast: 15 34 38;
+  --color-bg: 248 249 250; --color-bg-alt: 237 240 242; --color-surface: 255 255 255; --color-surface-raised: 255 255 255; --color-overlay: 37 43 51;
+  --color-text: 37 43 51; --color-text-muted: 91 101 111; --color-text-inverse: 255 255 255; --color-link: 24 105 122; --color-link-hover: 17 75 90;
+  --color-border: 216 221 225; --color-border-strong: 166 175 183; --color-focus-ring: 54 143 158; --color-success: 35 109 82; --color-warning: 140 81 19; --color-danger: 166 55 48; --color-info: 38 102 142;
+  --color-hardness-soft: 49 142 168; --color-hardness-slightly-hard: 88 153 116; --color-hardness-hard: 193 158 69; --color-hardness-very-hard: 206 117 58; --color-hardness-extreme: 168 70 67;
+  --gradient-hero: linear-gradient(128deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --gradient-cta: linear-gradient(115deg, rgb(var(--color-primary)), rgb(var(--color-primary-hover))); --shadow-color: 37 43 51;
+}
+
+html[data-theme-mode='dark'] {
+  color-scheme: dark;
+  --color-bg: 14 25 37; --color-bg-alt: 19 34 48; --color-surface: 24 41 57; --color-surface-raised: 30 50 68; --color-overlay: 7 17 27;
+  --color-text: 234 243 247; --color-text-muted: 174 194 205; --color-text-inverse: 255 255 255; --color-link: 102 208 220; --color-link-hover: 150 228 235;
+  --color-border: 56 77 92; --color-border-strong: 91 117 132; --shadow-color: 0 0 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme-mode='system'] {
+    color-scheme: dark;
+    --color-bg: 14 25 37; --color-bg-alt: 19 34 48; --color-surface: 24 41 57; --color-surface-raised: 30 50 68; --color-overlay: 7 17 27;
+    --color-text: 234 243 247; --color-text-muted: 174 194 205; --color-text-inverse: 255 255 255; --color-link: 102 208 220; --color-link-hover: 150 228 235;
+    --color-border: 56 77 92; --color-border-strong: 91 117 132; --shadow-color: 0 0 0;
+  }
+}

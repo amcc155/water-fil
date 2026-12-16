@@ -1,0 +1,22 @@
+@import '../styles/theme.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: rgb(var(--color-bg)); color: rgb(var(--color-text)); font-family: var(--font-body); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid rgb(var(--color-focus-ring)); outline-offset: 3px; }
+::selection { background: rgb(var(--color-secondary) / .35); }
+.hero-gradient { background: var(--gradient-hero); }
+.cta-gradient { background: var(--gradient-cta); }
+.watermark-dots { background-image: radial-gradient(rgb(var(--color-primary) / .08) 1px, transparent 1px); background-size: 18px 18px; }
+.fade-up { animation: fadeUp .75s ease both; }
+.fade-up-delay { animation: fadeUp .75s .15s ease both; }
+.gauge-marker { animation: markerIn .7s cubic-bezier(.2,.8,.2,1) both; transition: left .65s cubic-bezier(.2,.8,.2,1); }
+.water-drift { animation: waterDrift 4.5s ease-in-out infinite; }
+.water-wave { animation: waterWave 3.2s ease-in-out infinite; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes markerIn { from { transform: translate(-50%, 5px) scaleY(.35); opacity: .45; } to { transform: translate(-50%, 0) scaleY(1); opacity: 1; } }
+@keyframes waterDrift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes waterWave { 0%, 100% { transform: translateY(0) scaleX(.94); } 50% { transform: translateY(-3px) scaleX(1.04); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
