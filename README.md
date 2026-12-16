@@ -13,6 +13,10 @@ npm run dev
 
 Use Node.js 20.9 or newer. Open `http://localhost:3000`. Build with `npm run build` and serve the production output with `npm start`.
 
+## GitHub Pages deployment
+
+Pushing to `main` builds a static export and deploys the `out/` directory with GitHub Actions. In the repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow reads the Pages base path at build time, so project-site routes and assets work under `/WaterFiltration/` and can adapt if a custom domain is configured.
+
 ## Project structure
 
 ```text

@@ -1,5 +1,6 @@
 import type { InputHTMLAttributes, ReactNode, SelectHTMLAttributes, TextareaHTMLAttributes } from 'react';
 import { Check } from 'lucide-react';
+import Link from 'next/link';
 
 const buttonStyles = {
   primary: 'bg-primary text-primary-contrast hover:bg-primary-hover',
@@ -12,7 +13,9 @@ const buttonSizes = { sm: 'min-h-10 px-4 text-sm', md: 'min-h-12 px-5 text-sm', 
 export type ButtonVariant = keyof typeof buttonStyles;
 export function Button({ children, variant = 'primary', size = 'md', href, className = '', type = 'button' }: { children: ReactNode; variant?: ButtonVariant; size?: keyof typeof buttonSizes; href?: string; className?: string; type?: 'button' | 'submit' | 'reset' }) {
   const cls = `inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring focus-visible:ring-offset-2 focus-visible:ring-offset-bg ${buttonStyles[variant]} ${buttonSizes[size]} ${className}`;
-  return href ? <a href={href} className={cls}>{children}</a> : <button type={type} className={cls}>{children}</button>;
+  if (!href) return <button type={type} className={cls}>{children}</button>;
+  if (href.startsWith('/') && !href.startsWith('//')) return <Link href={href} className={cls}>{children}</Link>;
+  return <a href={href} className={cls}>{children}</a>;
 }
 
 export function Badge({ children, tone = 'primary', className = '' }: { children: ReactNode; tone?: 'primary' | 'secondary' | 'secondary-inverse' | 'accent' | 'success' | 'info'; className?: string }) {
@@ -20,7 +23,7 @@ export function Badge({ children, tone = 'primary', className = '' }: { children
   return <span className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-bold tracking-wide ${tones[tone]} ${className}`}>{children}</span>;
 }
 
-export function Card({ children, className = '' }: { children: ReactNode; className?: string }) { return <div className={`rounded-3xl border border-border bg-surface shadow-card ${className}`}>{children}</div>; }
+export function Card({ children, className = '', id }: { children: ReactNode; className?: string; id?: string }) { return <div id={id} className={`rounded-3xl border border-border bg-surface shadow-card ${className}`}>{children}</div>; }
 export function SectionBand({ children, variant = 'default', className = '', id }: { children: ReactNode; variant?: 'default' | 'alt' | 'primary' | 'dark'; className?: string; id?: string }) {
   const variants = { default: 'bg-bg text-text', alt: 'bg-bg-alt text-text', primary: 'bg-primary text-primary-contrast', dark: 'bg-overlay text-text-inverse' };
   return <section id={id} className={`${variants[variant]} py-20 sm:py-24 ${className}`}><div className="mx-auto w-full max-w-7xl px-5 sm:px-8">{children}</div></section>;
